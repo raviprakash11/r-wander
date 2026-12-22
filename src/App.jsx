@@ -25,7 +25,7 @@ export default function App() {
         <Journal onCursor={setCursorOn} />
         <NextTrip /><Community />
       </main>
-      <Footer onCredits={() => setCreditsOpen(true)} />
+      <Footer />
     </>
   );
 }

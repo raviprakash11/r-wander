@@ -14,7 +14,7 @@ export default function Journal({ onCursor }) {
       <div ref={refs.shell} className="gallery-shell">
         <div ref={refs.sticky} className="gallery-sticky">
           <div className="wrap">
-            <div className="eyeline"><Label dot className="dark">Where I've been</Label><Label>Sample journal entries</Label></div>
+            <div className="eyeline"><Label dot className="dark">Where I've been</Label><Label>The journal entries</Label></div>
             <div className="gallery-head">
               <h2>PLACES<br />THAT STAY.</h2>
               <p className="gallery-description">A collection of landscapes, cultures and places to revisit. Browse the journal by destination.</p>
